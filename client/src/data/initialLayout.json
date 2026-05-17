@@ -1,0 +1,37 @@
+﻿{
+  "canvas": {
+    "width": 900,
+    "height": 1600,
+    "orientation": "portrait",
+    "aspectRatio": "9:16"
+  },
+  "elements": [
+    {
+      "id": "header",
+      "type": "rectangle",
+      "x": 50,
+      "y": 50,
+      "width": 800,
+      "height": 200,
+      "label": "Header"
+    },
+    {
+      "id": "hero",
+      "type": "rectangle",
+      "x": 50,
+      "y": 280,
+      "width": 800,
+      "height": 520,
+      "label": "Hero section"
+    },
+    {
+      "id": "content",
+      "type": "rectangle",
+      "x": 50,
+      "y": 820,
+      "width": 800,
+      "height": 730,
+      "label": "Content area"
+    }
+  ]
+}
